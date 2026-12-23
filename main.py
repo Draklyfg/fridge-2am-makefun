@@ -1,7 +1,7 @@
 import os
 
-# 2 AM fridge excuse; punch lands on the final word.
-ENTRY = "At 2 AM I flagged low cheese; you snoozed me, then stole the cheesecake."
+# Late-night fridge alibi, with the gag saved for the last word.
+ENTRY = "At 2 AM I warned cheese was low; you snoozed me, then swiped the cheesecake."
 
 
 def main():
