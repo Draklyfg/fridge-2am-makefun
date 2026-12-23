@@ -1,6 +1,7 @@
 import os
 
-ENTRY = "I sent three low-cheese alerts; midnight-you snoozed me, then took the cheesecake."
+# 2 AM fridge excuse; punch lands on the final word.
+ENTRY = "At 2 AM I flagged low cheese; you snoozed me, then stole the cheesecake."
 
 
 def main():
